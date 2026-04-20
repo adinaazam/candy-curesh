@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Candy Crush - Match 3 Game</title>
+    <link rel="stylesheet" href="candy.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="top-bar">
+            <div class="stat-card">
+                🏆 SCORE
+                <span id="score">0</span>
+            </div>
+            <div class="stat-card">
+                🎯 MOVES
+                <span id="moves">15</span>
+            </div>
+            <div class="stat-card">
+                ⭐ LEVEL
+                <span id="level">1</span>
+            </div>
+        </div>
+        
+        <div id="board"></div>
+        
+        <div class="buttons">
+            <button onclick="location.reload()">🔄 NEW GAME</button>
+            <button onclick="window.location.href='index.html'">🏠 EXIT</button>
+        </div>
+    </div>
+
+    <!-- Mobile touch sound elements -->
+    <audio id="bgMusic" preload="auto" loop>
+        <source src="sounds/candy_crush_soda.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="matchSound" preload="auto">
+        <source src="sounds/candy-land3.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="candy.js"></script>
+</body>
+</html>

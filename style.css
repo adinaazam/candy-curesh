@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    height: 100vh;
+    overflow: hidden;
+    font-family: 'Arial', sans-serif;
+}
+
+.start-screen {
+    width: 100%;
+    height: 100vh;
+    background: url("start bg.jpg") no-repeat center center;
+    background-size: cover;
+    position: relative;
+    cursor: pointer;
+}
+
+.play-button {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+
+/* Mobile responsive - keeps full screen clickable */
+@media (max-width: 768px) {
+    .play-button {
+        width: 100%;
+        height: 100%;
+    }
+}
+
+/* Landscape mode */
+@media (max-width: 850px) and (orientation: landscape) {
+    .play-button {
+        width: 100%;
+        height: 100%;
+    }
+}
